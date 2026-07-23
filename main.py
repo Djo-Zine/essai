@@ -5,4 +5,5 @@ print(prod(3,4))
 
 
 print(sub(3,5))
+print(inc(5))
 
